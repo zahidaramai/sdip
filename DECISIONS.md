@@ -6779,3 +6779,18 @@ file, so it waits for the next release and its own review.
 
 **Known consumer.** The project site, sdip.dev, already presented SDIP as KLCube Network IP by
 the same ruling; with this entry the site and the repository agree.
+
+---
+
+## D-0152 — 2026-11-26 — Container image vendor label follows D-0151
+
+**Decision (owner ruling, 2026-11-26: "Change and push now").** The `org.opencontainers.image.vendor`
+label in `.github/workflows/publish.yml` now reads **KLCube Network**, matching the copyright holder
+recorded in D-0151. `org.opencontainers.image.authors` keeps **Zahid Aramai**: it names the author,
+as `CITATION.cff` does.
+
+**Scope.** One label line in a workflow file. No trigger, permission, step or action version
+changed; the workflow still runs only on a published release or manual dispatch, so this change
+starts no run. Images already published (`1.7.0` and earlier) keep their old label until the next
+release rebuilds them. Closes the item D-0151 recorded as owed.
+

@@ -68,7 +68,7 @@ jobs:
           labels: |
             org.opencontainers.image.title=SDIP
             org.opencontainers.image.authors=Zahid Aramai
-            org.opencontainers.image.vendor=Zahid Aramai
+            org.opencontainers.image.vendor=KLCube Network
             org.opencontainers.image.licenses=Apache-2.0
 
       - uses: docker/build-push-action@v6
