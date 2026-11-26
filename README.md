@@ -11,6 +11,8 @@
 
 *The product is not the file. The product is the file plus the proof.*
 
+[**sdip.dev**](https://sdip.dev): a walkthrough, a guide, and a certificate verifier that runs in your browser.
+
 <br />
 
 **Zahid Aramai**
