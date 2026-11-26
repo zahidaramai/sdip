@@ -6744,3 +6744,38 @@ programme's prereg harnesses (never linted), fixed without behaviour change; `ru
 installed: 58 distributions (7 from the extra: BSD, MIT, PSF, MIT-CMU), no GPL/AGPL;
 `test_repository_contract.py` passed in both runs. Figure (local):
 `.qc/2026-11-17/fulltests/fulltests_per_area.png`, drawn by `prereg/fulltests_figure.py`.
+
+---
+
+## D-0151 — 2026-11-26 — Copyright holder is KLCube Network; supersedes D-0011
+
+**Decision (owner ruling, 2026-11-26).** The copyright in SDIP is held by **KLCube Network**.
+The owner's words, given twice on that date while the project site was built: "wrap under full
+KLCube Network as IP fully", and, when asked how the site and this repository should be made to
+agree, "Update the repo to KLCube". `NOTICE` and the `README.md` footer now name KLCube Network as
+holder and Zahid Aramai as the person who created and maintains the software.
+
+**Supersedes D-0011**, which recorded Zahid Aramai personally as holder. D-0011 keeps its text
+(**SP10**). Its "what overturns it" clause named an employer's claim; this is a different case, a
+transfer the owner chose to make to the company his work runs through.
+
+**What does not change.**
+
+- The licence. SDIP stays Apache-2.0, and every right already granted under it stands.
+- Authorship. `CITATION.cff` cites the author of the software, not the holder of its copyright,
+  and keeps naming Zahid Aramai.
+- The third-party attributions in `NOTICE` sections 1 to 7, which are obligations to others.
+
+**What this entry does not establish, stated because it is a legal question and not a technical
+one.** It records who the owner says holds the copyright. It is not an assignment document, and
+this repository cannot observe whether one exists or is needed. "KLCube Network" is the name as
+the owner gave it; if the registered name of the entity differs, `NOTICE` is corrected by a new
+entry. D-0013's attestation was about publishing personal work under a personal identity and is
+not re-examined here.
+
+**Owed, not done in this change.** The container image labels in `.github/workflows/publish.yml`
+(`org.opencontainers.image.vendor`) still read Zahid Aramai. Changing them touches a workflow
+file, so it waits for the next release and its own review.
+
+**Known consumer.** The project site, sdip.dev, already presented SDIP as KLCube Network IP by
+the same ruling; with this entry the site and the repository agree.

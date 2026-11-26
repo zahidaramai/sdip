@@ -422,7 +422,7 @@ Common searches this project answers: *convert SEG-Y to Zarr* · *SEG-Y to MDIO 
 Built as an open-source contribution to the subsurface data community
 Kuala Lumpur, Malaysia
 
-© 2026 **Zahid Aramai** (M Zahid B Zamanshah) · Licensed under Apache-2.0
+© 2026 **KLCube Network** · Created and maintained by **Zahid Aramai** (M Zahid B Zamanshah) · Licensed under Apache-2.0
 
 *The product is not the file. The product is the file plus the proof.*
 
